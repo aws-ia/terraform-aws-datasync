@@ -1,7 +1,9 @@
 #############################
 # Create VPC and Subnets 
 #############################
-data "aws_availability_zones" "available" {}
+data "aws_availability_zones" "available" {
+  # checkov:skip=CKV_AWS_394: the example runs in any region the caller picks, so it can't pin zone names; it uses only the first var.subnet-count zones
+}
 
 #VPC flow logs enabled. Skipping tfsec bug https://github.com/aquasecurity/tfsec/issues/1941
 #tfsec:ignore:aws-ec2-require-vpc-flow-logs-for-all-vpcs
