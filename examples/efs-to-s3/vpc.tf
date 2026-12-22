@@ -8,7 +8,7 @@ data "aws_availability_zones" "available" {}
 module "vpc" {
   source  = "terraform-aws-modules/vpc/aws"
   version = ">=5.0.0"
-  cidr = var.vpc_cidr_block
+  cidr    = var.vpc_cidr_block
 
   azs             = slice(data.aws_availability_zones.available.names, 0, (var.subnet-count))
   private_subnets = [for subnet in range(var.subnet-count) : cidrsubnet(var.vpc_cidr_block, 8, subnet)] # For Private subnets
