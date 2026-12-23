@@ -83,7 +83,7 @@ resource "aws_kms_key_policy" "source-kms-key-policy" {
 #TFSEC Bucket logging for server access logs supressed. 
 #tfsec:ignore:aws-s3-enable-bucket-logging
 module "source_log_delivery_bucket" {
-  
+
   source                   = "terraform-aws-modules/s3-bucket/aws"
   version                  = ">=3.5.0"
   bucket                   = "${random_pet.prefix.id}-source-log-bucket"
