@@ -90,7 +90,7 @@ checkov
 ### Terraform test
 
 Functional tests use the native `terraform test` framework. `tests/01_mandatory.tftest.hcl` plans
-and applies `examples/basic`; add more `tests/*.tftest.hcl` files for other scenarios.
+and applies `examples/s3-to-s3`; add more `tests/*.tftest.hcl` files for other scenarios.
 
 ```sh
 # from the root of the repository
