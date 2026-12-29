@@ -9,7 +9,7 @@ import (
 func TestS3toS3(t *testing.T) {
 
 	terraformOptions := &terraform.Options{
-		TerraformDir: "../examples/s3-to-s3",
+		TerraformDir: "../examples/basic",
 		// Vars: map[string]interface{}{
 		// 	"myvar":     "test",
 		// 	"mylistvar": []string{"list_item_1"},

@@ -229,7 +229,7 @@ The `depends_on` meta-argument ensures that terraform creates the destination Da
 
 ## Other usage examples with DataSync Locations and Task module
 
-- Link to S3 to S3 same account sync example for in-cloud transfers : [s3-to-s3](examples/s3-to-s3/)
+- Link to S3 to S3 same account sync example for in-cloud transfers : [basic (S3 to S3)](examples/basic/)
 
 ## Support & Feedback
 

@@ -5,13 +5,13 @@
 run "mandatory_plan_basic" {
   command = plan
   module {
-    source = "./examples/s3-to-s3"
+    source = "./examples/basic"
   }
 }
 
 run "mandatory_apply_basic" {
   command = apply
   module {
-    source = "./examples/s3-to-s3"
+    source = "./examples/basic"
   }
 }
