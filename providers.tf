@@ -10,4 +10,8 @@ terraform {
       version = ">= 0.24.0"
     }
   }
+
+  provider_meta "aws" {
+    user_agent = ["AWS/1.0 aws-ia/datasync:0.2.0"]
+  }
 }
